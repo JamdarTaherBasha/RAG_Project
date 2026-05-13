@@ -1,0 +1,13 @@
+Lib/
+Scripts/
+Include/
+share/
+Faiss_index/
+etc/
+pyvenv.cfg
+
+__pycache__/
+*.pyc
+temp.pdf
+.vscode/
+.env
