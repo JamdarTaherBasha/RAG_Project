@@ -1,0 +1,100 @@
+# AI Share Market Analysis using RAG
+
+## Overview
+
+This project is an AI-powered Share Market Analysis application built using Retrieval-Augmented Generation (RAG). The system allows users to upload annual report PDFs and ask questions related to company performance, revenue, profit, risks, and financial insights.
+
+The application uses:
+
+* Streamlit for frontend UI
+* LangChain for orchestration
+* FAISS for vector database
+* HuggingFace embeddings
+* Google Gemini LLM for answering questions
+* PyPDF for PDF processing
+
+---
+
+## Features
+
+* Upload PDF reports
+* Automatic text chunking
+* Embedding generation using HuggingFace
+* FAISS vector storage
+* Semantic similarity search
+* AI-based question answering
+* Streamlit interactive interface
+
+---
+
+## Technologies Used
+
+* Python
+* Streamlit
+* LangChain
+* FAISS
+* HuggingFace Embeddings
+* Gemini API
+* PyPDF
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/JamdarTaherBasha/RAG_Project.git
+```
+
+### Move into Project Folder
+
+```bash
+cd RAG_Project
+```
+
+### Install Dependencies
+
+```bash
+pip install -r Requirements.txt
+```
+
+---
+
+## Run Application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## Project Workflow
+
+1. Upload PDF
+2. Extract text from PDF
+3. Split text into chunks
+4. Generate embeddings
+5. Store embeddings in FAISS
+6. Ask questions
+7. Retrieve relevant chunks
+8. Generate AI response using Gemini
+
+---
+
+## Example Questions
+
+* Who is the CEO of TCS?
+* What is the revenue growth?
+* What are the major risks mentioned?
+* What is the company’s net profit?
+
+---
+
+## Future Improvements
+
+* Multiple PDF support
+* Chat history
+* Cloud deployment
+* Better UI/UX
+* Advanced financial analytics
